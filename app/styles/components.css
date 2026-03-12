@@ -1,0 +1,22 @@
+.start-section {
+  @apply pt-24;
+
+  background: #7f52ff
+    radial-gradient(
+      89.53% 145.96% at 0.34% 100.79%,
+      #ef4857 0%,
+      #de4970 17.58%,
+      #b44db0 50.31%,
+      #7f52ff 97.03%
+    );
+}
+
+.header-module__border-rule {
+  box-shadow: none;
+}
+
+@media (min-width: 640px) {
+  .header-module__border-rule {
+    box-shadow: inset 0 -1px rgba(255, 255, 255, 0.3);
+  }
+}

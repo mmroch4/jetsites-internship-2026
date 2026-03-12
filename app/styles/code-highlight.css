@@ -1,0 +1,120 @@
+pre code.hljs {
+  @apply block overflow-x-auto;
+}
+
+code.hljs {
+  @apply px-1 pt-1.5;
+}
+
+.hljs {
+  @apply bg-kotlin-code-bg text-kotlin-code-fg;
+}
+
+.hljs-comment,
+.hljs-quote,
+.hljs-code,
+.hljs-formula {
+  color: #998;
+  font-style: italic;
+}
+
+.hljs-keyword,
+.hljs-selector-tag,
+.hljs-subst,
+.hljs-template-tag,
+.hljs-variable.language_ {
+  color: #333;
+  font-weight: bold;
+}
+
+.hljs-subst {
+  font-weight: normal;
+}
+
+.hljs-number,
+.hljs-literal,
+.hljs-variable,
+.hljs-template-variable,
+.hljs-tag .hljs-attr,
+.hljs-selector-attr,
+.hljs-selector-class {
+  color: #008080;
+}
+
+.hljs-string,
+.hljs-doctag,
+.hljs-meta .hljs-string {
+  color: #d14;
+}
+
+.hljs-title,
+.hljs-section,
+.hljs-selector-id,
+.hljs-title.function_ {
+  color: #900;
+  font-weight: bold;
+}
+
+.hljs-type,
+.hljs-class .hljs-title,
+.hljs-title.class_,
+.hljs-title.class_.inherited__ {
+  color: #458;
+  font-weight: bold;
+}
+
+.hljs-tag,
+.hljs-name,
+.hljs-attribute,
+.hljs-selector-pseudo {
+  color: #000080;
+  font-weight: normal;
+}
+
+.hljs-regexp,
+.hljs-link {
+  color: #009926;
+}
+
+.hljs-symbol,
+.hljs-bullet {
+  color: #990073;
+}
+
+.hljs-built_in,
+.hljs-builtin-name {
+  color: #0086b3;
+}
+
+.hljs-meta,
+.hljs-meta .hljs-keyword {
+  color: #999;
+  font-weight: bold;
+}
+
+.hljs-operator {
+  color: #005cc5;
+}
+
+.hljs-addition {
+  background: #dfd;
+}
+
+.hljs-deletion {
+  background: #fdd;
+}
+
+.hljs-emphasis {
+  font-style: italic;
+}
+
+.hljs-strong {
+  font-weight: bold;
+}
+
+.hljs-char.escape_,
+.hljs-params,
+.hljs-property,
+.hljs-punctuation {
+  /* intentionally unstyled */
+}

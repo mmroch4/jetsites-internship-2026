@@ -1,0 +1,22 @@
+@theme {
+  --breakpoint-*: initial;
+  --breakpoint-md: 640px;
+  --breakpoint-lg: 1000px;
+  --breakpoint-xl: 1276px;
+  --breakpoint-cart-mobile: 768px;
+
+  --color-kotlin-dark: #27282C;
+  --color-kotlin-purple: #7F52FF;
+  --color-kotlin-purple-dim: rgba(127, 82, 255, 0.8);
+  --color-kotlin-code-bg: #F5F5F5;
+  --color-kotlin-code-fg: #333;
+  --color-kotlin-gradient-red: #EF4857;
+  --color-kotlin-gradient-pink: #DE4970;
+  --color-kotlin-gradient-violet: #B44DB0;
+
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif,
+    "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Monaco,
+    Consolas, "Liberation Mono", "Courier New", monospace;
+  --font-serif: "GraublauSlab Regular", Georgia, serif;
+}

@@ -1,0 +1,7 @@
+:root {
+  --rs-color-primary-light-theme: var(--ktl-color-primary-light-theme, #7F52FF);
+  --rs-color-primary-t-dim-light-theme: rgba(127, 82, 255, 0.8);
+  --rs-font-family-ui: var(--ktl-font-family-inter, "Inter", ui-sans-serif,
+    system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji",
+    "Segoe UI Symbol", "Noto Color Emoji");
+}

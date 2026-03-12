@@ -1,0 +1,31 @@
+@layer base {
+  body {
+    line-height: 1;
+    text-rendering: optimizeLegibility;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-weight: normal;
+  }
+
+  a {
+    text-decoration: underline;
+  }
+
+  a:focus {
+    outline: thin dotted;
+  }
+
+  a:hover, a:active {
+    outline: 0;
+  }
+
+  pre {
+    white-space: pre-wrap;
+    word-wrap: break-word;
+  }
+
+  pre, code, var, kbd, samp {
+    font-family: var(--font-mono);
+  }
+}

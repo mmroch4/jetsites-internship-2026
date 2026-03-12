@@ -1,0 +1,55 @@
+{
+  "name": "task",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "react-router build",
+    "dev": "react-router dev",
+    "start": "react-router-serve ./build/server/index.js",
+    "typecheck": "react-router typegen && tsc"
+  },
+  "dependencies": {
+    "@jetbrains/kotlin-web-site-ui": "^4.14.4",
+    "@react-hook/resize-observer": "^2.0.2",
+    "@react-router/node": "7.12.0",
+    "@react-router/serve": "7.12.0",
+    "@rescui/button": "^0.23.3",
+    "@rescui/card": "^0.13.10",
+    "@rescui/switcher": "^0.12.8",
+    "@rescui/tab-list": "^0.16.3",
+    "@rescui/typography": "^0.24.3",
+    "@rescui/ui-contexts": "^0.6.0",
+    "body-scroll-lock": "^4.0.0-beta.0",
+    "clsx": "^2.1.1",
+    "highlight.js": "^11.11.1",
+    "isbot": "^5.1.31",
+    "react": "^19.2.4",
+    "react-dom": "^19.2.4",
+    "react-router": "7.12.0",
+    "tailwind-merge": "^3.5.0",
+    "ua-parser-js": "^2.0.9"
+  },
+  "overrides": {
+    "react-scrollbar-size": {
+      "react": "$react",
+      "react-dom": "$react-dom"
+    },
+    "react-popper": {
+      "react": "$react",
+      "react-dom": "$react-dom"
+    }
+  },
+  "devDependencies": {
+    "@react-router/dev": "7.12.0",
+    "@tailwindcss/vite": "^4.1.13",
+    "@types/highlight.js": "^9.12.4",
+    "@types/node": "^22",
+    "@types/react": "^19.2.7",
+    "@types/react-dom": "^19.2.3",
+    "@types/ua-parser-js": "^0.7.39",
+    "tailwindcss": "^4.1.13",
+    "typescript": "^5.9.2",
+    "vite": "^7.1.7",
+    "vite-tsconfig-paths": "^5.1.4"
+  }
+}
